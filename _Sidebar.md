@@ -1,3 +1,3 @@
 * Home
-  > Game Design Dokumentation
-  > Technische Dokumentation
+  * Game Design Dokumentation
+  * Technische Dokumentation
