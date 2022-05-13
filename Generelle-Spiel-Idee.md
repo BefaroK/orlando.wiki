@@ -1,0 +1,1 @@
+Hier steht bald die generelle Spiel Idee
